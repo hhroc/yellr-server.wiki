@@ -705,8 +705,8 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
 A valid response looks like:
 
     {
-        "assignments": {
-            "1": {
+        "assignments": [
+            {
                 "bottom_right_lat": 43,
                 "expire_datetime": "2014-09-10 04:20:51.034039",
                 "top_left_lng": -77.9,
