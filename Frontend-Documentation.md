@@ -42,4 +42,5 @@ bower_components/ # javascript dependencies
         angular.js # this gets compiled and put into scripts.js
 index.html
 Gruntfile.js
+Makefile # this will do all of the compiling for you
 ```
