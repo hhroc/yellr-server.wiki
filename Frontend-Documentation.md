@@ -19,10 +19,14 @@ app/
     contributors/
         …
     assignments/
-		… 
-    templates/
-        tip.html # template for our tip directive
-        assignment.html
+        … 
+    sass/
+        contributors/
+            contributor.scss
+        ...
+        site.scss
+        nav.scss
+        site-vars.scss
     moderator.app.js # initializes app
     moderator.routes.js # creates routes for each page
 assets/ # Build folder (all compiled assets and website go here).
