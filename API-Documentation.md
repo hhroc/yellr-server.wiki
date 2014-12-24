@@ -5,7 +5,7 @@
 
 This gets an access token that needs to be passed around with all admin api calls.
 
-    admin/get_access_token.json?user_name=<user_name>&password=<password>
+    admin/get_access_token.json?username=<username>&password=<password>
 
 Response:
 
