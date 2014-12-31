@@ -109,7 +109,7 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
 
     admin/create_question.json?token=238236fa-0e1a-499c-8051-c46e2f416387
 
-There are two parts of an assignment: the assignment itself, and the questions that go along with it.  Yellr supports multiple questions to support multiple languages.  The create_question.json is a HTTP POST event, and takes three mandatory fields.
+There are two parts of an assignment: the assignment itself, and the questions that go along with it.  Yellr supports multiple questions to support multiple languages.  The create_question.json is a HTTP POST event, and takes Four mandatory fields.
 
     language_code
         The two letter language code for the question ('en', 'es', 'fr', etc.)
@@ -127,6 +127,7 @@ There are two parts of an assignment: the assignment itself, and the questions t
         This is the type of question: free text, multiple choice, ect.
         Examples: 'free_text', 'multiple_choice'
 
+   [ OPTIONAL ]
     answers
         Optionally you can include a field called answers.  This field is a JSON array of
         strings.  This is used for questions types such as multiple choice.  You are allowed
