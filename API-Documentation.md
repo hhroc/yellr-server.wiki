@@ -160,7 +160,7 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
 
     admin/publish_assignment.json?token=238236fa-0e1a-499c-8051-c46e2f416387
 
-This call is an HTTP POST API. The command takes two fields:
+This call is an HTTP POST API. The command takes six fields:
 
     life_time
         This is a non-zero integer that represents the number of hours the assignment should live for.
