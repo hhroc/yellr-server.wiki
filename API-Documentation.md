@@ -127,7 +127,7 @@ There are two parts of an assignment: the assignment itself, and the questions t
         This is the type of question: free text, multiple choice, ect.
         Examples: 'free_text', 'multiple_choice'
 
-   [ OPTIONAL ]
+    [ OPTIONAL ]
     answers
         Optionally you can include a field called answers.  This field is a JSON array of
         strings.  This is used for questions types such as multiple choice.  You are allowed
