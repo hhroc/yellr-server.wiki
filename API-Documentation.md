@@ -60,36 +60,84 @@ Note: within the response there is the 'total_post_count' field.  This is the to
 
 Example response:
 
-        {
-    "post_count": 1,
-    "posts": {
-        "1": {
-            "reported": false,
-            "verified_user": true,
-            "post_id": 1,
-            "client_id": "ae6aff13-21d1-4fac-99c4-2bb7ef5992eb",
-            "language_code": "en",
-            "lat": 43,
-            "lng": -77.5,
-            "post_datetime": "2014-08-22 13:32:35.000678",
-            "media_objects": [
-                {
-                    "media_id": "d006f262-137f-4522-930d-e35fc0a37f91",
-                    "file_name": "",
-                    "media_text": "This is my post!",
-                    "caption": "",
-                    "media_type_description": "Text.",
-                    "media_type_name": "text"
-                }
-            ],
-            "user_id": 2,
-            "title": "My Post!",
-            "assignment_id": 1,
-            "language_name": "English"
-        }
-    },
-    "success": true
-}
+    {
+        "total_post_count": 3,
+        "posts": [
+            {
+                "reported": false,
+                "verified_user": false,
+                "post_id": 3,
+                "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
+                "language_code": "en",
+                "lat": 43.1,
+                "lng": -77.5,
+                "post_datetime": "2015-01-07 15:19:27.223430",
+                "media_objects": [
+                    {
+                        "media_id": "80774262-6cc7-4697-b852-95ea2d05dfdd",
+                        "file_name": "",
+                        "media_text": "I saw a policeman help walk an old lady accross the street today.",
+                        "caption": "",
+                        "media_type_description": "Text.",
+                        "media_type_name": "text"
+                    }
+                ],
+                "user_id": 2,
+                "title": "",
+                "assignment_id": null,
+                "language_name": "English"
+            },
+            {
+                "reported": false,
+                "verified_user": false,
+                "post_id": 2,
+                "client_id": "120ce16c-4d52-48e4-8f7a-11e8ee49879c",
+                "language_code": "en",
+                "lat": 43.1,
+                "lng": -77.5,
+                "post_datetime": "2015-01-07 15:19:26.948721",
+                "media_objects": [
+                    {
+                        "media_id": "d4d8a1d7-92c4-425d-b722-a21b95537295",
+                        "file_name": "",
+                        "media_text": "Going out to Da CLUB!!!",
+                        "caption": "",
+                        "media_type_description": "Text.",
+                        "media_type_name": "text"
+                    }
+                ],
+                "user_id": 3,
+                "title": "",
+                "assignment_id": 1,
+                "language_name": "English"
+            },
+            {
+                "reported": false,
+                "verified_user": false,
+                "post_id": 1,
+                "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
+                "language_code": "en",
+                "lat": 43.1,
+                "lng": -77.5,
+                "post_datetime": "2015-01-07 15:19:26.665846",
+                "media_objects": [
+                    {
+                        "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
+                        "file_name": "",
+                        "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
+                        "caption": "",
+                        "media_type_description": "Text.",
+                        "media_type_name": "text"
+                    }
+                ],
+                "user_id": 2,
+                "title": "",
+                "assignment_id": 1,
+                "language_name": "English"
+            }
+        ],
+        "success": true
+    }
 
 There are two different errors that can come back:
 
@@ -410,34 +458,58 @@ Note: the keys will be the post id's within the database, and may not go in orde
 This is what a valid response looks like:
 
 
-        {
-        "post_count": 1,
-        "posts": {
-            "1": {
+    {
+        "post_count": 2,
+        "posts": [
+            {
                 "reported": false,
-                "verified_user": true,
-                "post_id": 1,
-                "client_id": "ae6aff13-21d1-4fac-99c4-2bb7ef5992eb",
+                "verified_user": false,
+                "post_id": 2,
+                "client_id": "120ce16c-4d52-48e4-8f7a-11e8ee49879c",
                 "language_code": "en",
-                "lat": 43,
+                "lat": 43.1,
                 "lng": -77.5,
-                "post_datetime": "2014-08-22 13:32:35.000678",
+                "post_datetime": "2015-01-07 15:19:26.948721",
                 "media_objects": [
                     {
-                        "media_id": "d006f262-137f-4522-930d-e35fc0a37f91",
+                        "media_id": "d4d8a1d7-92c4-425d-b722-a21b95537295",
                         "file_name": "",
-                        "media_text": "This is my post!",
+                        "media_text": "Going out to Da CLUB!!!",
+                        "caption": "",
+                        "media_type_description": "Text.",
+                        "media_type_name": "text"
+                    }
+                ],
+                "user_id": 3,
+                "title": "",
+                "assignment_id": 1,
+                "language_name": "English"
+            },
+            {
+                "reported": false,
+                "verified_user": false,
+                "post_id": 1,
+                "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
+                "language_code": "en",
+                "lat": 43.1,
+                "lng": -77.5,
+                "post_datetime": "2015-01-07 15:19:26.665846",
+                "media_objects": [
+                    {
+                        "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
+                        "file_name": "",
+                        "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
                         "media_type_description": "Text.",
                         "media_type_name": "text"
                     }
                 ],
                 "user_id": 2,
-                "title": "My Post!",
+                "title": "",
                 "assignment_id": 1,
                 "language_name": "English"
             }
-        },
+        ],
         "success": true
     }
 
@@ -616,37 +688,37 @@ Note: the keys will be the post id's within the database, and may not go in orde
 
 A valid response looks like this:
 
-    {
+        {
         "post_count": 1,
         "collection_id": 1,
-        "posts": {
-            "1": {
+        "posts": [
+            {
                 "reported": false,
                 "verified_user": true,
                 "post_id": 1,
-                "client_id": "652f9a1a-2ff9-4dfa-814b-e6aea89c71d9",
+                "client_id": "ef32b30b-6e86-4210-ae2a-15b9de670c13",
                 "language_code": "en",
                 "lat": 43.1,
-                "lng": 77.5,
-                "post_datetime": "2014-08-26 15:10:41.814522",
+                "lng": -77.5,
+                "post_datetime": "2015-01-07 15:19:26.665846",
                 "media_objects": [
                     {
-                        "media_id": "8ffe03f4-b30c-4b7e-a759-eeefaaa43ccf",
+                        "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
                         "file_name": "",
-                        "media_text": "This is my post!!!",
+                        "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
                         "media_type_description": "Text.",
                         "media_type_name": "text"
                     }
                 ],
                 "user_id": 2,
-                "title": "MAH POST",
-                "assignment_id": 0,
+                "title": "",
+                "assignment_id": 1,
                 "language_name": "English"
             }
-        },
+        ],
         "success": true,
-        "collection_name": "My First Collection"
+        "collection_name": "Assignment #1"
     }
 
 ###admin/get_my_collections.json###
@@ -781,32 +853,32 @@ A valid response looks like:
 
     {
         "post_count": 1,
-        "posts": {
-            "1": {
+        "posts": [
+            {
                 "reported": false,
                 "verified_user": true,
                 "post_id": 1,
-                "client_id": "dbab0fc0-0771-47c2-b252-ccb3e7dcb4d9",
+                "client_id": "ef32b30b-6e86-4210-ae2a-15b9de670c13",
                 "language_code": "en",
                 "lat": 43.1,
                 "lng": -77.5,
-                "post_datetime": "2014-09-08 22:26:15.833802",
+                "post_datetime": "2015-01-07 15:19:26.665846",
                 "media_objects": [
                     {
-                        "media_id": "2791ebcc-42ca-40e8-b012-bb1d46571ce8",
-                        "file_name": "b97b91cc-0a3e-4ae9-98e1-d440f7cc07b4.jpg",
-                        "media_text": "",
+                        "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
+                        "file_name": "",
+                        "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
-                        "media_type_description": "An Image.",
-                        "media_type_name": "image"
+                        "media_type_description": "Text.",
+                        "media_type_name": "text"
                     }
                 ],
-                "user_id": 7,
-                "title": "My post!",
-                "assignment_id": 6,
+                "user_id": 2,
+                "title": "",
+                "assignment_id": 1,
                 "language_name": "English"
             }
-        },
-        "client_id": "dbab0fc0-0771-47c2-b252-ccb3e7dcb4d9",
+        ],
+        "client_id": "ef32b30b-6e86-4210-ae2a-15b9de670c13",
         "success": true
     }
