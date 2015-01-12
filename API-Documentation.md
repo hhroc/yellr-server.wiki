@@ -75,7 +75,8 @@ Example response:
                 "media_objects": [
                     {
                         "media_id": "80774262-6cc7-4697-b852-95ea2d05dfdd",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "I saw a policeman help walk an old lady accross the street today.",
                         "caption": "",
                         "media_type_description": "Text.",
@@ -99,7 +100,8 @@ Example response:
                 "media_objects": [
                     {
                         "media_id": "d4d8a1d7-92c4-425d-b722-a21b95537295",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "Going out to Da CLUB!!!",
                         "caption": "",
                         "media_type_description": "Text.",
@@ -123,7 +125,8 @@ Example response:
                 "media_objects": [
                     {
                         "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
                         "media_type_description": "Text.",
@@ -473,7 +476,8 @@ This is what a valid response looks like:
                 "media_objects": [
                     {
                         "media_id": "d4d8a1d7-92c4-425d-b722-a21b95537295",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "Going out to Da CLUB!!!",
                         "caption": "",
                         "media_type_description": "Text.",
@@ -497,7 +501,8 @@ This is what a valid response looks like:
                 "media_objects": [
                     {
                         "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
                         "media_type_description": "Text.",
@@ -704,7 +709,8 @@ A valid response looks like this:
                 "media_objects": [
                     {
                         "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
                         "media_type_description": "Text.",
@@ -866,7 +872,8 @@ A valid response looks like:
                 "media_objects": [
                     {
                         "media_id": "668ad40c-1c39-41b1-baf5-5cb9e3c5f64f",
-                        "file_name": "",
+                        "file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339.jpg",
+                        "preview_file_name": "4c1c23ab-d989-49fc-af1a-594a38cc1339p.jpg",
                         "media_text": "Hopefully staying awake long enough to see the ball drop ... :/",
                         "caption": "",
                         "media_type_description": "Text.",
