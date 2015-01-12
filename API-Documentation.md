@@ -526,6 +526,14 @@ This is what a valid response looks like:
         "success": true
     }
 
+The file_name and preview_file_name fields are used in this manor:
+
+    http://<root_domain>/media/<file_name>
+
+    - and -
+
+    http://<root_domain>/media/<preview_file_name>
+
 ###admin/publish_story.json###
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
@@ -735,6 +743,14 @@ A valid response looks like this:
         "collection_name": "Assignment #1"
     }
 
+The file_name and preview_file_name fields are used in this manor:
+
+    http://<root_domain>/media/<file_name>
+
+    - and -
+
+    http://<root_domain>/media/<preview_file_name>
+
 ###admin/get_my_collections.json###
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
@@ -897,3 +913,11 @@ A valid response looks like:
         "client_id": "ef32b30b-6e86-4210-ae2a-15b9de670c13",
         "success": true
     }
+
+The file_name and preview_file_name fields are used in this manor:
+
+    http://<root_domain>/media/<file_name>
+
+    - and -
+
+    http://<root_domain>/media/<preview_file_name>
