@@ -154,6 +154,14 @@ There are two different errors that can come back:
         "success": false
     }
     
+The file_name and preview_file_name fields are used in this manor:
+
+    http://<root_domain>/media/<file_name>
+
+    - and -
+
+    http://<root_domain>/media/<preview_file_name>
+
 ###admin/create_question.json###
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
