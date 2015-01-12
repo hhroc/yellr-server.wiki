@@ -767,6 +767,7 @@ Here is what a valid response looks like:
                 "enabled": true,
                 "collection_datetime": "2014-09-04 22:44:01.727454",
                 "decription": "A collection that I will put posts in.",
+                "post_count": 43,
                 "collection_id": 1
             }
         ],
