@@ -288,6 +288,10 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
 
 This call is an HTTP POST API. The command takes six fields:
 
+    name
+        This is a short name for the assignment so it is easily picked out when several are displayed.
+        This is only used on the moderator side, and will not be displayed to users.
+
     life_time
         This is a non-zero integer that represents the number of hours the assignment should live for.
 
@@ -342,6 +346,10 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
     admin/create_message.json?token=238236fa-0e1a-499c-8051-c46e2f416387
 
 This call is an HTTP POST API. The command takes two fields:
+
+    name
+        This is a short name for the assignment so it is easily picked out when several are displayed.
+        This is only used on the moderator side, and will not be displayed to users.
 
     life_time
         This is a non-zero integer that represents the number of hours the assignment should live for.
@@ -880,6 +888,7 @@ A valid response looks like:
             {
                 "bottom_right_lat": 43,
                 "expire_datetime": "2014-09-10 04:20:51.034039",
+                "name": "Are you listening?"
                 "top_left_lng": -77.9,
                 "top_left_lat": 43.4,
                 "questions": [
