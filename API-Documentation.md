@@ -10,13 +10,19 @@ This gets an access token that needs to be passed around with all admin api call
 Response:
 
     {
-        "organization": "Yellr",
-        "token": "c25b7689-8d00-41b6-ad48-dd93d7dcca6f",
-        "last_name": "Duffy",
-        "first_name": "Timothy",
-        "success": true
+        "username": "temp_user",
+        "first_name": "",
+        "last_name": "",
+        "fence": {
+            "bottom_right_lat": 43,
+            "top_left_lng": -77.9,
+            "top_left_lat": 43.4,
+            "bottom_right_lng": -77.3
+        },
+        "success": true,
+        "token": "5861d170-7de2-4373-b86d-1520c46cea0a",
+        "organization": ""
     }
-
 Possible error messages include:
 
     Bad credentials:
@@ -506,6 +512,22 @@ The following fields are required:
 
     organization
         The organization the user belongs to.
+
+    fence_top_left_lat
+        
+        Users default top left geo fence box latitude value.
+
+    fence_top_left_lng
+
+        Users default top left geo fence box longitude value.
+
+    fence_bottom_right_lat
+
+        Users default bottom right geo fence box latitude value.
+
+    fence_bottom_right_lng
+
+        Users default bottom right geo fence box longitude value.
 
 A response looks like:
 
