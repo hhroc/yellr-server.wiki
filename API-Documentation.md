@@ -92,6 +92,7 @@ Example response:
                 "user_id": 2,
                 "title": "",
                 "assignment_id": null,
+                "assignment_name": null,
                 "language_name": "English"
             },
             {
@@ -117,6 +118,7 @@ Example response:
                 "user_id": 3,
                 "title": "",
                 "assignment_id": 1,
+                "assignment_name": "What are you doing for new years?",
                 "language_name": "English"
             },
             {
@@ -142,6 +144,7 @@ Example response:
                 "user_id": 2,
                 "title": "",
                 "assignment_id": 1,
+                "assignment_name": "What are you doing for new years?",
                 "language_name": "English"
             }
         ],
