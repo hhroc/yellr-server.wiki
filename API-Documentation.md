@@ -42,7 +42,7 @@ Possible error messages include:
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
 
-    admin/get_posts.json?token=238236fa-0e1a-499c-8051-c46e2f416387&start=<start_index>&count=<count>&reported=<reported>
+    admin/get_posts.json?token=238236fa-0e1a-499c-8051-c46e2f416387&start=<start_index>&count=<count>&deleted=<deleted>
 
 There are thre optional fields:
 
@@ -57,9 +57,9 @@ There are thre optional fields:
         Note: If count is not specified, then it defaults to 50.
 
     [ OPTIONAL ]
-    reported
-        This is a boolean value (0 or 1) that, when set to 1, will include all reported posts.  A 
-        post is set to reported via the admin/report_post.json end point.
+    deleted
+        This is a boolean value (0 or 1) that, when set to 1, will include all deleted posts.  A 
+        post is set to deleted via the admin/report_post.json end point.
 
 Note: within the response there is the 'total_post_count' field.  This is the total number of
       posts within the database.  This is useful for paging.
@@ -70,7 +70,7 @@ Example response:
         "total_post_count": 3,
         "posts": [
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": false,
                 "post_id": 3,
                 "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
@@ -96,7 +96,7 @@ Example response:
                 "language_name": "English"
             },
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": false,
                 "post_id": 2,
                 "client_id": "120ce16c-4d52-48e4-8f7a-11e8ee49879c",
@@ -122,7 +122,7 @@ Example response:
                 "language_name": "English"
             },
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": false,
                 "post_id": 1,
                 "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
@@ -190,7 +190,7 @@ Example response:
     {
         "post" :
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": false,
                 "post_id": 1,
                 "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
@@ -573,7 +573,7 @@ This is what a valid response looks like:
         "post_count": 2,
         "posts": [
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": false,
                 "post_id": 2,
                 "client_id": "120ce16c-4d52-48e4-8f7a-11e8ee49879c",
@@ -598,7 +598,7 @@ This is what a valid response looks like:
                 "language_name": "English"
             },
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": false,
                 "post_id": 1,
                 "client_id": "c844debc-7671-4226-aada-b8b4bf58040b",
@@ -814,7 +814,7 @@ A valid response looks like this:
         "collection_id": 1,
         "posts": [
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": true,
                 "post_id": 1,
                 "client_id": "ef32b30b-6e86-4210-ae2a-15b9de670c13",
@@ -987,7 +987,7 @@ A valid response looks like:
         "post_count": 1,
         "posts": [
             {
-                "reported": false,
+                "deleted": false,
                 "verified_user": true,
                 "post_id": 1,
                 "client_id": "ef32b30b-6e86-4210-ae2a-15b9de670c13",
