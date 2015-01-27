@@ -864,6 +864,8 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
 
 Here is what a valid response looks like:
 
+Note that assignment_id and assignment_name will be populated if the collection is associated with an assignment.  Each time an assignment is created, a collection is automatically created with it, and assigned to the assignment.
+
     {
         "collections": [
             {
@@ -873,7 +875,9 @@ Here is what a valid response looks like:
                 "collection_datetime": "2014-09-04 22:44:01.727454",
                 "decription": "A collection that I will put posts in.",
                 "post_count": 43,
-                "collection_id": 1
+                "collection_id": 1,
+                "assignment_id": null,
+                "assignment_name": null,
             }
         ],
         "success": true
