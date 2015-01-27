@@ -58,8 +58,8 @@ There are thre optional fields:
 
     [ OPTIONAL ]
     deleted
-        This is a boolean value (0 or 1) that, when set to 1, will include all deleted posts.  A 
-        post is set to deleted via the admin/report_post.json end point.
+        This will return only the deleted posts if set to a non-zero int.  If omitted or set to 0, 
+        posts that are not deleted will be returned.
 
 Note: within the response there is the 'total_post_count' field.  This is the total number of
       posts within the database.  This is useful for paging.
@@ -557,6 +557,11 @@ This is returns all of the posts associated with an assignment.  It is a HTTP GE
     [ OPTIONAL ]
     count
         This can be used to limit the number of posts that are returned.  This is useful for paging.
+
+    [ OPTIONAL ]
+    deleted
+        This will return only the deleted posts if set to a non-zero int.  If omitted or set to 0, 
+        posts that are not deleted will be returned.
 
 Note: that the media_objects array will hold all of the media objects associated with the post.
 
