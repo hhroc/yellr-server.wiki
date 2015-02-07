@@ -3,6 +3,8 @@
 ----------------------
 ###server_info.json###
 
+NOTE: DEPRECATED 
+
 Returns information about the version of the server, and the required version of the client software.  This is a HTTP GET end point.
 
 Field Descriptions:
@@ -101,9 +103,9 @@ Field Descriptions:
 
     assignment_id:
 
-        This is of type text, and holds the optional assignment id the post is responding to.  Since user 
-        posts can be responses to assignments, this field will hold the assignment id that the post is
-        responding to.
+        This is of type text, and holds the assignment id the post is responding to.  This field will hold
+        the assignment id that the post is responding to.  If this is a free-post (not associated with an
+        assignment) then set this to "0".
 
     language_code:
 
