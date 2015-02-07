@@ -3,7 +3,7 @@
 ----------------------
 ###server_info.json###
 
-NOTE: DEPRECATED 
+NOTE: DEPRECATED - DO NOT USE
 
 Returns information about the version of the server, and the required version of the client software.  This is a HTTP GET end point.
 
