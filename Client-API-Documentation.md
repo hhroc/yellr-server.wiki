@@ -119,7 +119,7 @@ Field Descriptions:
         Note: If responding to an assignment, the response post should have the same language code as the
         question being asked.
 
-    title
+    title [NOTE: DEPRECATED - DO NOT USE]
         The title of the post.
 
     lat:
