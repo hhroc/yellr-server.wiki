@@ -403,36 +403,19 @@ Valid response looks like:
         "verified": false,
         "success": true,
         "post_count": 1,
-        "posts": {
-            "1": {
-                "reported": false,
-                "verified_user": true,
-                "post_id": 1,
-                "client_id": "dbab0fc0-0771-47c2-b252-ccb3e7dcb4d9",
-                "language_code": "en",
-                "lat": 43.1,
-                "lng": -77.5,
-                "post_datetime": "2014-09-08 22:26:15.833802",
-                "media_objects": [
-                    {
-                        "media_id": "2791ebcc-42ca-40e8-b012-bb1d46571ce8",
-                        "file_name": "b97b91cc-0a3e-4ae9-98e1-d440f7cc07b4.jpg",
-                        "media_text": "",
-                        "caption": "",
-                        "media_type_description": "An Image.",
-                        "media_type_name": "image"
-                    }
-                ],
-                "user_id": 7,
-                "title": "My post!",
-                "assignment_id": 6,
-                "language_name": "English"
-            }
-        },
+        "post_view_count": 0,
         "organization": "",
+        "post_used_count": 0,
         "email": ""
     }
     
+For unverified users, `first_name`, `last_name`, `organization`, and `email` will be `""`.  `post_count`, `post_view_count`, and `post_used_count` will always be a real number greater or equal to 0.
+
+    post_view_count
+        This represents the number of posts that a moderator/subscriber have viewed of the users
+
+    post_used_count
+        This represents the number of posts that have been used in a story by a moderator/subscriber.
 
 
 ###create_response_message.json###
