@@ -468,6 +468,9 @@ The following fields are required:
     username
         This is a unique username the user uses to login with
 
+    password
+        This is the sha256 of the users password.
+
     first_name
         The users first name
 
