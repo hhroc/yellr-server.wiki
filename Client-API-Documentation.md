@@ -455,3 +455,39 @@ Valid responses:
         "message_id": 6,
         "success": true
     }
+
+###verify_user.json###
+
+This end point is used when a client wants to become 'verified' within the yellr system. This matches a name and email address with the client id.  This is a HTTP POST end point.
+
+The following fields are required:
+
+    client_id
+        This is the UUID of the account that will be set to verified, with the paired name and email address.
+
+    username
+        This is a unique username the user uses to login with
+
+    first_name
+        The users first name
+
+    last_name
+        The users last name
+    
+    email [optional]
+        The users email address
+
+A response looks like:
+
+    {
+        "verfied_user_id": 33,
+        "success": true
+    }
+
+An error would look like:
+
+    {
+        "error_text": "Username, email, and/or client ID already registered",
+        "success": false
+    }
+
