@@ -5,7 +5,15 @@
 
 This gets an access token that needs to be passed around with all admin api calls.
 
-    admin/get_access_token.json?username=<username>&password=<password>
+    admin/get_access_token.json
+
+POST fields:
+
+    username
+        =<username>
+
+    password
+        =<password>
 
 Response:
 
