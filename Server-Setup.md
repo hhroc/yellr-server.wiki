@@ -10,4 +10,8 @@ First, we will setup the PostgreSQL server.
     
 You will need to create a user with permissions to the yellrdb database.
 
+Additionally, you may want to reset the database with this command:
+
+    $ sudo -u postgres dropdb "yellrdb"; sudo -u postgres createdb "yellrdb"; sudo -u postgres psql -d yellrdb -c "CREATE EXTENSION postgis;"; sudo -u postgres psql -d yellrdb -c "CREATE EXTENSION postgis_topology;"
+
 
