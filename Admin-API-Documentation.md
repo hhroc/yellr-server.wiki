@@ -46,6 +46,43 @@ Possible error messages include:
         "error_text": "Missing 'username' or 'password' within request"
     }
 
+###admin/check_logged_in.json###
+
+This end point sees if the user is logged in using a token passed via a GET param, or by looking at the session.
+
+    admin/check_logged_in.json
+
+Fields:
+
+    [optional]
+    token
+        This is an optional field of the token.  In cases where sessions are not used, this is where the token being checked would be passed.
+
+An example response looks like:
+
+    {
+        "logged_in": false,
+        "success": true
+    }
+
+###admin/logout.json###
+
+This end point logs the user out, removing the token from the database and session.
+
+    admin/logout.json
+
+Fields
+
+    [optional]
+    token
+        This is an optional field of the token.  In cases where sessions are not used, this is where the token being checked would be passed.
+
+An example response looks like:
+
+    {
+        "success": true
+    }
+
 ###admin/get_posts.json###
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
