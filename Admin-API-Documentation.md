@@ -1,4 +1,19 @@
 
+#NOTE: THIS PAGE IS DEPRECATED AND WILL SOON BE REMOVED.  DO NOT USE THESE DOCS!#
+
+***
+
+***
+
+***
+
+***
+
+***
+
+***
+
+
 ##Admin APIs##
 
 ###admin/get_access_token.json###
@@ -1130,3 +1145,5 @@ The file_name and preview_file_name fields are used in this manor:
     - and -
 
     http://<root_domain>/media/<preview_file_name>
+
+
