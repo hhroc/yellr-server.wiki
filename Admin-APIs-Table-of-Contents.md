@@ -40,7 +40,7 @@
 
  - [admin/get_my_messages.json](https://github.com/hhroc/yellr-server/wiki/admin-get_my_messages.json)
 
- - [create_message.json](https://github.com/hhroc/yellr-server/wiki/admin-create_message.json)
+ - [admin/create_message.json](https://github.com/hhroc/yellr-server/wiki/admin-create_message.json)
 
 
 ###[User and Organization End Points]()###
