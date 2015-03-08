@@ -73,12 +73,6 @@
  - [admin/get_my_collections.json](https://github.com/hhroc/yellr-server/wiki/admin-get_my_collections.json)
 
 
-###[Assignment End Points]()###
-
- - [admin/get_assignments.json](https://github.com/hhroc/yellr-server/wiki/admin-get_assignments.json)
- - [admin/get_assignment_responses.json](https://github.com/hhroc/yellr-server/wiki/admin-get_assignment_responses.json)
-
-
 ###[Miscellaneous End Points]()###
 
  - [admin/register_post_view.json](https://github.com/hhroc/yellr-server/wiki/admin-register_post_view.json)
