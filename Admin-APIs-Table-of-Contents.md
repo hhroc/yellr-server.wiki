@@ -43,7 +43,7 @@
  - [admin/create_message.json](https://github.com/hhroc/yellr-server/wiki/admin-create_message.json)
 
 
-###[User and Organization End Points]()###
+###[User End Points]()###
 
  - [admin/get_organizations.json](https://github.com/hhroc/yellr-server/wiki/admin-get_organizations.json)
 
