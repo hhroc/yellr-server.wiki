@@ -466,6 +466,30 @@ A response looks like:
         "success": true
     }
 
+###admin/get_organizations.json###
+
+All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
+
+    admin/get_organizations.json?token=238236fa-0e1a-499c-8051-c46e2f416387
+
+This command returns the organizations the system.  It is a HTTP GET request.
+
+A response looks like:
+
+    {
+        "organizations": [
+            {
+                "description": "",
+                "created": "2015-03-07 17:21:26.350299",
+                "contact_email": "",
+                "contact_name": "",
+                "id": 1,
+                "name": "Yellr"
+            }
+        ],
+        "success": true
+    }
+
 ###admin/get_question_types.json###
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
@@ -490,6 +514,35 @@ A response looks like:
                 "question_type_description": "Allows for up to ten multiple choice options"
             }
         ],
+        "success": true
+    }
+
+###admin/add_organization.json###
+
+All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
+
+    admin/create_user.json?token=238236fa-0e1a-499c-8051-c46e2f416387
+
+This allows for creating new organizations.  This is a HTTP POST request.
+
+The following fields are required:
+
+    name
+        The name of the organization.
+
+    description
+        A brief description of the organization.
+
+    contact_name
+        A contact name for the organization.
+
+    contact_email
+        An email address for the contact name.
+
+An example of a response looks like:
+
+    {
+        "organization_id": 2,
         "success": true
     }
 
