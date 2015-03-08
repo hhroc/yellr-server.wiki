@@ -8,26 +8,25 @@ There are three optional fields:
 
     [ OPTIONAL ]
     start
-        Start allows you to set a starting index for the responses.  This is useful for paging.
+        Start allows you to set a starting index for the responses.  This is 
+        useful for paging.
         Note: If start is not specified, then it defaults to 0.
 
     [ OPTIONAL ]
     count
-        Count allows you to set the number of responses to return.  This is useful for paging.
+        Count allows you to set the number of responses to return.  This is 
+        useful for paging.
         Note: If count is not specified, then it defaults to 50.
 
     [ OPTIONAL ]
     deleted
-        This will return only the deleted posts if set to a non-zero int.  If omitted or set to 0, 
+        This will return only the deleted posts if set to a non-zero int.  If 
+        omitted or set to 0, 
         posts that are not deleted will be returned.
-
-Note: within the response there is the 'total_post_count' field.  This is the total number of
-      posts within the database.  This is useful for paging.
 
 Example response:
 
     {
-        "total_post_count": 3,
         "posts": [
             {
                 "deleted": false,
