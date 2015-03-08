@@ -76,7 +76,7 @@
 ###[Assignment End Points]()###
 
  - [admin/get_assignments.json](https://github.com/hhroc/yellr-server/wiki/admin-get_assignments.json)
- - [admin/]()
+ - [admin/get_assignment_responses.json](https://github.com/hhroc/yellr-server/wiki/admin-get_assignment_responses.json)
 
 
 ###[Miscellaneous End Points]()###
