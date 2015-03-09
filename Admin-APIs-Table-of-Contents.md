@@ -51,6 +51,7 @@
 
  - [admin/create_user.json](https://github.com/hhroc/yellr-server/wiki/admin-create_user.json)
 
+ - [admin/change_password.json](https://github.com/hhroc/yellr-server/wiki/admin-change_password.json)
 
 ###[Story End Points]()###
 
