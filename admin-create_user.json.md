@@ -27,7 +27,8 @@ The following fields are required:
         The email address of the user.
 
     organization_id
-        The organization_id the user belongs to. (see: https://github.com/hhroc/yellr-server/wiki/admin-get_organizations.json )
+        The organization_id the user belongs to. 
+        (see: https://github.com/hhroc/yellr-server/wiki/admin-get_organizations.json )
 
     fence_top_left_lat
         
