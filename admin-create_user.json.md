@@ -11,7 +11,7 @@ The following fields are required:
     user_type
         This is the type of the user.  Valid values are: admin, moderator, subscriber, user
 
-    user_name
+    username
         This is a username that is used to login with.
 
     password
