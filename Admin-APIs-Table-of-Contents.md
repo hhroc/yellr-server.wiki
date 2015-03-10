@@ -20,6 +20,9 @@
 
  - [admin/get_user_posts.json](https://github.com/hhroc/yellr-server/wiki/admin-get_user_posts.json)
 
+ - [admin/delete_post.json](https://github.com/hhroc/yellr-server/wiki/admin-delete_post.json)
+
+ - [admin/approve_post.json](https://github.com/hhroc/yellr-server/wiki/admin-approve_post.json)
 
 ###[Assignment End Points]()###
 
