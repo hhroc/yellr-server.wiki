@@ -1,8 +1,8 @@
-###admin/get_user_posts.json###
+###admin/get_client_posts.json###
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
 
-    admin/get_user_posts.json?token=238236fa-0e1a-499c-8051-c46e2f416387&client_id=<client_id>
+    admin/get_client_posts.json?token=238236fa-0e1a-499c-8051-c46e2f416387&client_id=<client_id>
 
 This command registers that a post has been viewed by a admin/mod/sub.  It is a HTTP GET request.
 
