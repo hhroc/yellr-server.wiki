@@ -2,7 +2,7 @@
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
 
-    admin/create_user.json?token=238236fa-0e1a-499c-8051-c46e2f416387
+    admin/change_password.json?token=238236fa-0e1a-499c-8051-c46e2f416387
 
 This allows for creating new organizations.  This is a HTTP POST request.
 
