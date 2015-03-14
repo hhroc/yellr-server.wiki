@@ -7,7 +7,8 @@ All admin api's require a token to be passed in.  See [get_access_token.json](ht
 This allows for creating new organizations.  This is a HTTP POST request.
 
 The following fields are required:
-
+    username
+        username of account logged in
     password
         The new password that should be used.
 
