@@ -2,7 +2,7 @@
 ###[Post End Points]()###
  - [upload_media.json](https://github.com/hhroc/yellr-server/wiki/upload_media.json)
  - [publish_post.json](https://github.com/hhroc/yellr-server/wiki/publish_post.json)
-
+ - [register_vote.json](https://github.com/hhroc/yellr-server/wiki/register_vote.json)
 
 ###[Assignment End Points]()###
  - [get_assignments.json](https://github.com/hhroc/yellr-server/wiki/get_assignments.json)
