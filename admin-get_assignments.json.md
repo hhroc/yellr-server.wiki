@@ -2,7 +2,22 @@
 
 All admin api's require a token to be passed in.  See [get_access_token.json](https://github.com/hhroc/yellr/wiki/API-Documentation#adminget_access_tokenjson) for more information.
 
-    admin/get_my_assignments.json?token=238236fa-0e1a-499c-8051-c46e2f416387
+    admin/get_assignments.json?token=238236fa-0e1a-499c-8051-c46e2f416387
+
+Fields include:
+
+    [optional]
+    expired
+        If set to 1, will return only expired assignments.  If set to 0 will return 
+        not-expired assignments.  Defaults to 0.
+
+    [optional]
+    start
+        Starting index for paging.  Defaults to 0.
+
+    [optional]
+    count
+        Number of responses to return.  Defaults to 25.  If value is larger than 25, will fall back to 25.
 
 A valid response looks like:
 
