@@ -8,8 +8,8 @@ Fields include:
 
     [optional]
     expired
-        If set to 1, will return only expired assignments.  If set to 0 will return 
-        not-expired assignments.  Defaults to 0.
+        If set to 1, will return only expired assignments.  If set to 0 will 
+        return not-expired assignments.  Defaults to 0.
 
     [optional]
     start
@@ -17,7 +17,8 @@ Fields include:
 
     [optional]
     count
-        Number of responses to return.  Defaults to 25.  If value is larger than 25, will fall back to 25.
+        Number of responses to return.  Defaults to 25.  If value is larger 
+        than 25, will fall back to 25.
 
 A valid response looks like:
 
