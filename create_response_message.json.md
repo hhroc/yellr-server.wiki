@@ -2,7 +2,7 @@
 
 This API is used to respond to a message sent by an admin/mod/sub.
 
-    create_response_message?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    create_response_message?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 This call is an HTTP POST API.  The command takes the following fields:
 
