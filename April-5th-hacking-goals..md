@@ -2,7 +2,7 @@ This is a nice landing page to reference for our goals for yellr-server for the 
 
 ****
 
-High priority tickets:
+####High priority tickets:####
 
 @Nolski
 
@@ -23,7 +23,7 @@ High priority tickets:
 
 [Flag/Delete button should remove tile from raw feed](https://github.com/hhroc/yellr-server/issues/61)
 
-Low priority tickets:
+####Low priority tickets:####
 
 @Nolski
 
