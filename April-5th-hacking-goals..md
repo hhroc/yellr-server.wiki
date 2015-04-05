@@ -8,16 +8,16 @@ This is a nice landing page to reference for our goals for yellr-server for the 
 
 [Don't flash the under-laying HTML when not logged in.](https://github.com/hhroc/yellr-server/issues/250)
 
-[User data not showing on refresh](https://github.com/hhroc/yellr-server/issues/238)
+~~[User data not showing on refresh](https://github.com/hhroc/yellr-server/issues/238)~~
 
 [Moderator feed- View Post - post text not shown on posts with images](https://github.com/hhroc/yellr-server
 /issues/184)
 
 @thequbit
 
-[Add a text prompt when adding a geofence](https://github.com/hhroc/yellr-server/issues/188)
+~~[Add a text prompt when adding a geofence](https://github.com/hhroc/yellr-server/issues/188)~~
 
-[Make creating geo-fense smarter.](https://github.com/hhroc/yellr-server/issues/253)
+~~[Make creating geo-fense smarter.](https://github.com/hhroc/yellr-server/issues/253)~~
 
 <no one assigned>
 
