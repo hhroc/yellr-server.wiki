@@ -4,7 +4,8 @@ This is a nice landing page to reference for our goals for yellr-server for the 
 
 High priority tickets:
 
-@Nolski:
+@Nolski
+
 [Don't flash the under-laying HTML when not logged in.](https://github.com/hhroc/yellr-server/issues/250)
 
 [User data not showing on refresh](https://github.com/hhroc/yellr-server/issues/238)
