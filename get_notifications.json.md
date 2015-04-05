@@ -2,7 +2,7 @@
 
 The get_notifications.json end-point gets all notifications for the user.  This is an HTTP GET end point.
 
-    get_notifications.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    get_notifications.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Field Descriptions:
 
