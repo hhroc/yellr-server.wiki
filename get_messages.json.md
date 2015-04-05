@@ -2,7 +2,7 @@
 
 The get_messages.json gets any messages the user may have waiting for them.  This includes response messages.  This is an HTTP GET end point;
 
-    /get_messages.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    /get_messages.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Field Descriptions:
 
