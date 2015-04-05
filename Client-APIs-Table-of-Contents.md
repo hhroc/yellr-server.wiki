@@ -1,5 +1,6 @@
 
 ###[Post End Points]()###
+ - [get_local_post.json](https://github.com/hhroc/yellr-server/wiki/get_local_posts.json)
  - [upload_media.json](https://github.com/hhroc/yellr-server/wiki/upload_media.json)
  - [publish_post.json](https://github.com/hhroc/yellr-server/wiki/publish_post.json)
  - [register_vote.json](https://github.com/hhroc/yellr-server/wiki/register_vote.json)
