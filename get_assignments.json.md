@@ -2,7 +2,7 @@
 
 The get_assignments.json end point will return all assignments that have geo fences that include the current lat/lng of the user. This is a HTTP GET end point.
 
-    get_assignments.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    get_assignments.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Field Descriptions:
 
