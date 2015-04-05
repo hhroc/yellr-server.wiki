@@ -2,7 +2,7 @@
 
 This end point allows users to get the current stories that your location is showing.
 
-    get_stories.json?client_id=<client_id>&lat=<lat>&lng=<lng>&language_code=<language_code>
+    get_stories.json?cuid=<client_id>&lat=<lat>&lng=<lng>&language_code=<language_code>
 
 There are four required fields:
 
