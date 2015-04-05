@@ -1,4 +1,4 @@
-###get_stories.json###
+###get_local_posts.json###
 
 This end point allows users to get the posts local to them (~ 5 miles square).
 
