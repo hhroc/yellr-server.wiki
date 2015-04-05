@@ -2,7 +2,7 @@
 
 This end point is used when a client wants to become 'verified' within the yellr system. This matches a name and email address with the client id.  This is a HTTP POST end point.
 
-    verify_user.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    verify_user.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 The following fields are required:
 
