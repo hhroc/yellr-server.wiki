@@ -2,7 +2,7 @@
 
 Returns information about the user.
 
-    get_profile.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    get_profile.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Required fields:
 
