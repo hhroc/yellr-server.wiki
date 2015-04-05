@@ -2,7 +2,7 @@
 
 The publish_post.json end point allows the client to publish a post to the server with any number of media objects associated with it.  This is an HTTP POST end point.
 
-    publish_post.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    publish_post.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Field Descriptions:
 
