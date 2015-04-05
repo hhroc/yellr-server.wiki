@@ -2,7 +2,7 @@
 
 The upload_media.json end point allows for the client to upload a media object of text, image, audio, or video.  Multiple media objects can be associated with a post.  This is an HTTP POST end point.
 
-    upload_media.json?client_id=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    upload_media.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Field Descriptions:
 
