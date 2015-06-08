@@ -2,7 +2,7 @@
 
 The register_vote.json end point allows the client to up-vote or down-vote any post.  This is an HTTP POST end point.
 
-    egister_vote.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
+    register_vote.json?cuid=<client_id>&language_code=<language_code>&lat=<lat>&lng=<lng>
 
 Field Descriptions:
 
