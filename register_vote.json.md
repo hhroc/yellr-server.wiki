@@ -52,6 +52,6 @@ If the client calls the the end point a second time and then is_up_vote value is
 A valid response looks like:
 
     {
-        "vite_id": 1071,
+        "vote_id": 1071,
         "success": true
     }
